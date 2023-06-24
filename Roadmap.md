@@ -17,5 +17,5 @@ Welcome to the cloud-concierge Roadmap!
 ### State Backend Managers
 - SpaceLift
 
---
-Let us know what else you would like to see!
+-----------------
+Let us know what else you would like to see by opening an issue!
