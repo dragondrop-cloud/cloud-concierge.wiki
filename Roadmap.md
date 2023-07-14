@@ -3,6 +3,7 @@
 Welcome to the cloud-concierge Roadmap!
 
 ## Features on our Roadmap
+- OPA integration
 - Optional opening of matching Jira ticket after a cloud-concierge execution has occured
 - Support CheckOV security scanning
 - Support trivvy security scanning
